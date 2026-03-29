@@ -1,0 +1,18 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+
+# Environment
+.env
+venv/
+env/
+
+# ChromaDB persistence
+chroma_db/
+
+# Uploaded documents
+uploads/
+
+# IDE
+.vscode/
+.idea/
